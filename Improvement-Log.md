@@ -1,7 +1,5 @@
 ## Todo In Order:
 
-* Add rocket emoji count
-* Define recent and prev columns to the time interval
 * Add option to export to CSV (tabulate can do this)
 * Split main.py and AutoDD.py
 * Make video on how to use 
