@@ -1,7 +1,6 @@
 ## Todo In Order:
 
 * Add rocket emoji count
-* Add other subreddits (investing, wsb)
 * Define recent and prev columns to the time interval
 * Add option to export to CSV (tabulate can do this)
 * Split main.py and AutoDD.py
